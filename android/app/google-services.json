@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "407483914458",
+    "firebase_url": "https://firstex-f187c-default-rtdb.firebaseio.com",
+    "project_id": "firstex-f187c",
+    "storage_bucket": "firstex-f187c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:407483914458:android:f02fa61cae209565e92de3",
+        "android_client_info": {
+          "package_name": "com.example.person"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1kngWIYf3OhliZqDP99hFphZ4vt3eM68"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:407483914458:android:f07cbea9fd8eb349e92de3",
+        "android_client_info": {
+          "package_name": "com.example.personalitytest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1kngWIYf3OhliZqDP99hFphZ4vt3eM68"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:407483914458:android:0c3da65ecfb7eda1e92de3",
+        "android_client_info": {
+          "package_name": "com.example.test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1kngWIYf3OhliZqDP99hFphZ4vt3eM68"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
